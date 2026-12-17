@@ -21,7 +21,3 @@ Cybersecurity student focused on network security and systems, working toward a 
  
 The repositories also serve as a record of my research and an experiment in AI-assisted research: AI tools help find sources, compare options and check the records, while the decisions, builds and testing are my own.
  
-## Contact
- 
-- LinkedIn: ___
-- Email: ___
