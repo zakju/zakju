@@ -1,5 +1,7 @@
 # zakju
 
+*Using open knowledge and artificial intelligence to enhance natural intelligence.*
+
 Cybersecurity student focused on network security and systems, working toward a master's in cybersecurity or AI. Every project here is planned, built, tested and improved, with the reasoning behind each decision written down.
 
 ## Study Courses
