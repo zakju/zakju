@@ -31,6 +31,6 @@ These courses follow the same loop as the build projects: research the exam outl
 - **Decisions with sources:** each choice records the options considered, the trade-offs and where the information came from.
 - **Tested, not assumed:** designs are validated against defined tests, and failures are logged with their fixes.
 - **Safe publishing:** the designs and the reasoning are public; identifiers, secrets and open weaknesses are not.
-- **Free to learn from:** original work is licensed CC BY-NC-ND 4.0, so it can be studied and shared with credit, but not sold or republished in modified form.
+- **Free to learn from:** the Part 107, FCC Ham Technician and AI Foundations courses are free and open: content under CC BY-SA 4.0 and code under the MIT License, so they can be reused and adapted with credit. Lernpfad is free to use but all rights reserved.
 
 The repositories are also a research record and an experiment in AI-assisted research: AI tools help find sources, compare options and check the records, while the decisions, builds and testing are the owner's.
