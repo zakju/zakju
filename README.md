@@ -46,7 +46,7 @@ flowchart LR
     subgraph LAB["Homelab"]
         NET["Firewall and<br>network"]
         subgraph PVE["Proxmox host"]
-            subgraph VM["Fedora Server virtual machine"]
+            subgraph VM["Linux virtual machine"]
                 DASH["Dashboard"]
                 SVC["Background<br>services"]
                 STORE[("Storage")]
