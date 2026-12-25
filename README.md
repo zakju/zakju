@@ -4,20 +4,37 @@
 
 Cybersecurity student focused on network security and systems, working toward a master's in cybersecurity or AI. Every project here is planned, built, tested and improved, with the reasoning behind each decision written down.
 
+## Meletria
+
+**[Meletria](https://www.meletria.com)** is a learning platform with its own courses, designed around one question: can the learner still do it a week later, on problems not seen before? Lessons explain why, exercises give less help step by step, and a later test with new questions shows what stayed.
+
+| German: *Sounds of German* | Math: *Fractions* |
+|---|---|
+| ![First step of a German lesson in Meletria, with goals and a table of long and short vowels](images/meletria-german.png) | ![First step of a math lesson in Meletria, a problem about loading episodes before a flight](images/meletria-math.png) |
+
+- **Prosodia · Language:** German, planned from CEFR A1 to C2. The first A1 lessons are online, with recorded dialogues in computer-made voices.
+- **Porisma · Math:** the math behind computing and AI. Math I, from fractions to logarithms, is online; Math II has begun.
+- **Security:** answer keys stay on the server, two-step sign-in is available, access is closed by default, and a written threat model links threats to controls and tests.
+- **Quality:** course texts, code and the built website are checked automatically before every release.
+- **Built with:** TypeScript, Next.js, React, PostgreSQL (Supabase), Playwright, Vercel.
+
+Status: early version, in testing with invited learners. The home page is open to everyone; lessons need an account, and the code is private.
+
 ## Study Courses
 
-Self-built courses for certifications, graduate prerequisites and languages, each with a stated goal and a way to measure whether the method works. They pair concise lessons and diagrams with spaced-repetition (Anki) cards, and practice tests to find weak areas. The teaching technique is adapted to each subject.
+Free, open courses for certifications and graduate prerequisites, each with a stated goal and a way to measure whether the method works. They pair concise lessons and diagrams with spaced-repetition (Anki) cards, and practice tests to find weak areas. The teaching technique is adapted to each subject.
 
 | Course | Goal | How it's measured | Skills it shows |
 |---|---|---|---|
 | [FAA Part 107](https://github.com/zakju/part-107-course) | Pass the Remote Pilot knowledge test and keep the knowledge | Practice scores by test area, final score vs. national average, retest at 6 months | Aviation regulations, airspace and sectional charts, aviation weather, risk management |
 | [AI Foundations](https://github.com/zakju/ai-foundations-course) | Meet the math prerequisites for a master's in AI or cybersecurity | Final exam score for each part, three from-scratch builds passing their checks, card retention at 3 and 12 months | Probability and statistics, linear algebra, gradients, Python and NumPy (linear regression, PCA, logistic regression) |
 | [FCC Ham Technician](https://github.com/zakju/fcc-ham-technician-course) | Pass the Technician exam with minimal study time | Exam score, study hours, practice-score trend, card retention at 3 and 12 months | RF fundamentals, electronics, antennas, radio regulations |
-| [Lernpfad (German)](https://zakju.github.io/lernpfad/) | Take a beginner from CEFR A1 to C2, each level confirmed by an official model test. A1 is in development: units 0 to 3 of 18 are online, with lessons, flashcards, guided conversations and graded readers | Model-test score per module against the 60% pass mark, study hours per level, coverage of the official word lists, retest at 6 months | Language acquisition, curriculum design from the CEFR and Goethe-Institut handbooks, spaced repetition, building a static course website |
 
 These courses follow the same loop as the build projects: research the exam outline, build the material, test against practice exams, and improve what the results expose.
 
-## Projects
+## Hardware and Lab Projects
+
+The repositories of these projects are private for now.
 
 | Project | What it is | Skills it shows |
 |---|---|---|
@@ -30,7 +47,7 @@ These courses follow the same loop as the build projects: research the exam outl
 - **One method across every project:** Research → Preparation → Implementation → Validation → Improvement, as an iterative loop rather than a straight line.
 - **Decisions with sources:** each choice records the options considered, the trade-offs and where the information came from.
 - **Tested, not assumed:** designs are validated against defined tests, and failures are logged with their fixes.
-- **Safe publishing:** the designs and the reasoning are public; identifiers, secrets and open weaknesses are not.
-- **Free to learn from:** the Part 107, FCC Ham Technician and AI Foundations courses are free and open: content under CC BY-SA 4.0 and code under the MIT License, so they can be reused and adapted with credit. Lernpfad is free to use but all rights reserved.
+- **Safe publishing:** public repositories show the design and the reasoning; identifiers, secrets and open weaknesses stay out.
+- **Free to learn from:** the Part 107, FCC Ham Technician and AI Foundations courses are free and open: content under CC BY-SA 4.0 and code under the MIT License, so they can be reused and adapted with credit. Meletria is all rights reserved.
 
-The repositories are also a research record and an experiment in AI-assisted research: AI tools help find sources, compare options and check the records, while the decisions, builds and testing are the owner's.
+The repositories are also a research record and an experiment in AI-assisted research: AI tools help find sources, compare options, write code and course material, and run checks, while the goals, the decisions and the final approval are the owner's.
