@@ -16,7 +16,7 @@ Cybersecurity student focused on network security and systems, working toward a 
 
 - **Prosodia · Language:** German, planned from CEFR A1 to C2. The first A1 lessons are online, with recorded dialogues in computer-made voices and a practice exam at the first checkpoint.
 - **Porisma · Math:** the math behind computing and AI. Math I, from fractions to logarithms, is online; Math II has begun. An optional part, Graduate Test Math, prepares for the math of graduate admission tests.
-- **Room for more languages:** lessons, tests, cards and review are kept apart from the course content, so that later languages can use the same framework. German is the only language so far.
+- **Built to grow:** lessons, tests, flashcards and review run on one shared framework, kept apart from the course content. It already carries language and math, new subjects such as flight and radio are in preparation on the same base, and further languages can follow. German is the only language so far.
 - **Security:** answer keys stay on the server, two-step sign-in is available, access is closed by default, and a written threat model links threats to controls and tests.
 - **Quality:** course texts, code and the built website are checked automatically before every release. AI-simulated learners try new lessons, and AI audits look for security, speed and other faults; neither replaces human testers.
 - **Built with:** TypeScript, Next.js, React, PostgreSQL (Supabase), Playwright, Vercel.
