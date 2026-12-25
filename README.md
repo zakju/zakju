@@ -65,7 +65,7 @@ Status: in development, paper trading with a simulated broker only. The pictures
 
 ## Earlier Study Courses (Ended)
 
-> **Status: ended, no longer in production.** These three courses are not developed or updated any more, so rules, exam questions and links in them can be out of date. The repositories stay free for anyone to view and inspect.
+> **Status: ended, no longer in production.** These three courses are not developed or updated any more, so rules, exam questions and links in them can be out of date. The repositories stay free for anyone to view and inspect. [Meletria](#meletria) supersedes them: new flight and radio courses are in preparation there, and its math course is planned to reach the AI Foundations topics. Most of this is not online yet.
 
 Free, open courses for certifications and graduate prerequisites, each planned with a stated goal and a way to measure whether the method works. They paired concise lessons and diagrams with spaced-repetition (Anki) cards, and practice tests to find weak areas. The teaching technique was adapted to each subject.
 
