@@ -34,8 +34,32 @@ A trading dashboard that extends what a person can do instead of trading for the
 - **Process:** Sitrep → Recon → Targeting → Infil (getting in) → Exfil (getting out) → Debrief.
 - **Risk first:** it works out the most to pay for a trade to be worth its risk, checks every order against fixed limits, and has a kill switch for new trades.
 - **Honest testing:** ideas are judged after trading costs, next to simply holding an S&P 500 fund. More than 500 tests so far and no winner yet, failures logged too.
-- **Private by design:** the dashboard opens only on the machine it runs on. Self-hosting on a homelab Linux server, reached through an encrypted SSH tunnel, is being set up.
+- **Private by design:** the dashboard opens only on the machine it runs on.
 - **Built with:** Python, plain local files and 400+ automated tests.
+
+**Planned home, on the homelab:** it is designed to run on its own virtual machine on the Proxmox host of the [homelab](#hardware-and-lab-projects) below. The way in is an encrypted SSH tunnel, and nothing is open to the internet. The setup guide is written; the server comes next.
+
+```mermaid
+flowchart LR
+    PC["Operator's computer"]
+    DATA["Market data"]
+    subgraph LAB["Homelab"]
+        NET["Firewall and<br>network"]
+        subgraph PVE["Proxmox host"]
+            subgraph VM["Fedora Server virtual machine"]
+                DASH["Dashboard"]
+                SVC["Background<br>services"]
+                STORE[("Storage")]
+            end
+        end
+    end
+    PC ==>|"SSH tunnel"| NET
+    NET ==> DASH
+    DATA -->|"comes in"| NET
+    NET --> SVC
+    SVC --> STORE
+    STORE --> DASH
+```
 
 Status: in development, paper trading with a simulated broker only. The pictures use made-up stocks and prices, and the code is private. Not investment advice.
 
