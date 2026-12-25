@@ -20,6 +20,22 @@ Cybersecurity student focused on network security and systems, working toward a 
 
 Status: early version, in testing with invited learners. The home page is open to everyone; lessons need an account, and the code is private.
 
+## Two-Speed Trader
+
+A trading dashboard that extends what a person can do instead of trading for them. It starts with the whole market and narrows it, step by step, to one planned trade. The program suggests; the operator decides.
+
+| Recon: *the whole market* | Execution: *one planned trade* |
+|---|---|
+| ![Sector map in Two-Speed Trader, with made-up companies as green and red boxes](images/two-speed-trader-recon.png) | ![Execution page in Two-Speed Trader, a chart of a made-up stock with stop, infil and exfil lines beside the risk and reward](images/two-speed-trader-execution.png) |
+
+- **Process:** Sitrep → Recon → Targeting → Infil (getting in) → Exfil (getting out) → Debrief.
+- **Risk first:** it works out the most to pay for a trade to be worth its risk, checks every order against fixed limits, and has a kill switch for new trades.
+- **Honest testing:** ideas are judged after trading costs, next to simply holding an S&P 500 fund. More than 500 tests so far and no winner yet, failures logged too.
+- **Private by design:** the dashboard opens only on the machine it runs on. Self-hosting on a homelab Linux server, reached through an encrypted SSH tunnel, is being set up.
+- **Built with:** Python, plain local files and 400+ automated tests.
+
+Status: in development, paper trading with a simulated broker only. The pictures use made-up stocks and prices, and the code is private. Not investment advice.
+
 ## Study Courses
 
 Free, open courses for certifications and graduate prerequisites, each with a stated goal and a way to measure whether the method works. They pair concise lessons and diagrams with spaced-repetition (Anki) cards, and practice tests to find weak areas. The teaching technique is adapted to each subject.
