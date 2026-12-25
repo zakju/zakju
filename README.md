@@ -35,7 +35,8 @@ A trading dashboard that extends what a person can do instead of trading for the
 - **Risk first:** it works out the most to pay for a trade to be worth its risk, checks every order against fixed limits, and has a kill switch for new trades.
 - **Honest testing:** ideas are judged after trading costs, next to simply holding an S&P 500 fund. More than 500 tests so far and no winner yet, failures logged too.
 - **Private by design:** the dashboard opens only on the machine it runs on.
-- **Built with:** Python, plain local files and 400+ automated tests.
+- **Two purposes:** market analysis for everyday use, and a planned security lab for practicing attack and defense. Break-in attempts from Kali Linux will target a throwaway copy with made-up data, on an isolated network. Every way in that is found becomes a fix and a permanent test.
+- **Built with:** Python, local files, SQLite and 600+ automated tests.
 
 **Planned home, on the homelab:** it is designed to run on its own virtual machine on the Proxmox host of the [homelab](#hardware-and-lab-projects) below. The way in is an encrypted SSH tunnel, and nothing is open to the internet. The setup guide is written; the server comes next.
 
