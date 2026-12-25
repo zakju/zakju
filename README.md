@@ -8,33 +8,20 @@ Cybersecurity student focused on network security and systems, working toward a 
 
 **[Meletria](https://www.meletria.com)** is a learning platform with its own courses, designed around one question: can the learner still do it a week later, on problems not seen before? Lessons explain why, exercises give less help step by step, and a later test with new questions shows what stayed.
 
+> **Status: invite-only beta, looking for new testers.** Lessons are free during the beta and open with an invitation. Testers are 18 or older and work through German from zero or math from fractions, at their own pace.
+
 | German: *Sounds of German* | Math: *Fractions* |
 |---|---|
 | ![First step of a German lesson in Meletria, with goals and a table of long and short vowels](images/meletria-german.png) | ![First step of a math lesson in Meletria, a problem about loading episodes before a flight](images/meletria-math.png) |
 
-- **Prosodia · Language:** German, planned from CEFR A1 to C2. The first A1 lessons are online, with recorded dialogues in computer-made voices.
-- **Porisma · Math:** the math behind computing and AI. Math I, from fractions to logarithms, is online; Math II has begun.
+- **Prosodia · Language:** German, planned from CEFR A1 to C2. The first A1 lessons are online, with recorded dialogues in computer-made voices and a practice exam at the first checkpoint.
+- **Porisma · Math:** the math behind computing and AI. Math I, from fractions to logarithms, is online; Math II has begun. An optional part, Graduate Test Math, prepares for the math of graduate admission tests.
+- **Room for more languages:** lessons, tests, cards and review are kept apart from the course content, so that later languages can use the same framework. German is the only language so far.
 - **Security:** answer keys stay on the server, two-step sign-in is available, access is closed by default, and a written threat model links threats to controls and tests.
-- **Quality:** course texts, code and the built website are checked automatically before every release.
+- **Quality:** course texts, code and the built website are checked automatically before every release. AI-simulated learners try new lessons, and AI audits look for security, speed and other faults; neither replaces human testers.
 - **Built with:** TypeScript, Next.js, React, PostgreSQL (Supabase), Playwright, Vercel.
 
-Status: early version, in testing with invited learners. The home page is open to everyone; lessons need an account, and the code is private.
-
-## Two-Speed Trader
-
-A trading dashboard that extends what a person can do instead of trading for them. It starts with the whole market and narrows it, step by step, to one planned trade. The program suggests; the operator decides.
-
-| Recon: *the whole market* | Execution: *one planned trade* |
-|---|---|
-| ![Sector map in Two-Speed Trader, with made-up companies as green and red boxes](images/two-speed-trader-recon.png) | ![Execution page in Two-Speed Trader, a chart of a made-up stock with stop, infil and exfil lines beside the risk and reward](images/two-speed-trader-execution.png) |
-
-- **Process:** Sitrep → Recon → Targeting → Infil (getting in) → Exfil (getting out) → Debrief.
-- **Risk first:** it works out the most to pay for a trade to be worth its risk, checks every order against fixed limits, and has a kill switch for new trades.
-- **Honest testing:** ideas are judged after trading costs, next to simply holding an S&P 500 fund. More than 500 tests so far and no winner yet, failures logged too.
-- **Private by design:** the dashboard opens only on the machine it runs on. Self-hosting on a homelab Linux server, reached through an encrypted SSH tunnel, is being set up.
-- **Built with:** Python, plain local files and 400+ automated tests.
-
-Status: in development, paper trading with a simulated broker only. The pictures use made-up stocks and prices, and the code is private. Not investment advice.
+The home page is open to everyone; the code is private.
 
 ## Study Courses
 
