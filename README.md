@@ -8,7 +8,7 @@ Cybersecurity student focused on network security and systems, working toward a 
 
 **[Meletria](https://www.meletria.com)** is a learning platform with its own courses, designed around one question: can the learner still do it a week later, on problems not seen before? Lessons explain why, exercises give less help step by step, and a later test with new questions shows what stayed.
 
-> **Status: invite-only beta, looking for new testers.** Lessons are free during the beta and open with an invitation. Testers are 18 or older and work through German from zero or math from fractions, at their own pace.
+> **Status: invite-only beta, looking for new testers.** Lessons are free during the beta and open with an invitation. Testers are 18 or older and work through German from zero or math from fractions, at their own pace. To ask for an invitation, write to [meletria@sh1.mozmail.com](mailto:meletria@sh1.mozmail.com) and name the course.
 
 | German: *Sounds of German* | Math: *Fractions* |
 |---|---|
