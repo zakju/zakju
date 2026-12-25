@@ -63,17 +63,19 @@ flowchart LR
 
 Status: in development, paper trading with a simulated broker only. The pictures use made-up stocks and prices, and the code is private. Not investment advice.
 
-## Study Courses
+## Earlier Study Courses (Ended)
 
-Free, open courses for certifications and graduate prerequisites, each with a stated goal and a way to measure whether the method works. They pair concise lessons and diagrams with spaced-repetition (Anki) cards, and practice tests to find weak areas. The teaching technique is adapted to each subject.
+> **Status: ended, no longer in production.** These three courses are not developed or updated any more, so rules, exam questions and links in them can be out of date. The repositories stay free for anyone to view and inspect.
 
-| Course | Goal | How it's measured | Skills it shows |
+Free, open courses for certifications and graduate prerequisites, each planned with a stated goal and a way to measure whether the method works. They paired concise lessons and diagrams with spaced-repetition (Anki) cards, and practice tests to find weak areas. The teaching technique was adapted to each subject.
+
+| Course | Goal | Planned measure | Skills it shows |
 |---|---|---|---|
 | [FAA Part 107](https://github.com/zakju/part-107-course) | Pass the Remote Pilot knowledge test and keep the knowledge | Practice scores by test area, final score vs. national average, retest at 6 months | Aviation regulations, airspace and sectional charts, aviation weather, risk management |
 | [AI Foundations](https://github.com/zakju/ai-foundations-course) | Meet the math prerequisites for a master's in AI or cybersecurity | Final exam score for each part, three from-scratch builds passing their checks, card retention at 3 and 12 months | Probability and statistics, linear algebra, gradients, Python and NumPy (linear regression, PCA, logistic regression) |
 | [FCC Ham Technician](https://github.com/zakju/fcc-ham-technician-course) | Pass the Technician exam with minimal study time | Exam score, study hours, practice-score trend, card retention at 3 and 12 months | RF fundamentals, electronics, antennas, radio regulations |
 
-These courses follow the same loop as the build projects: research the exam outline, build the material, test against practice exams, and improve what the results expose.
+These courses followed the same loop as the build projects: research the exam outline, build the material, test against practice exams, and improve what the results expose.
 
 ## Hardware and Lab Projects
 
@@ -91,6 +93,6 @@ The repositories of these projects are private for now.
 - **Decisions with sources:** each choice records the options considered, the trade-offs and where the information came from.
 - **Tested, not assumed:** designs are validated against defined tests, and failures are logged with their fixes.
 - **Safe publishing:** public repositories show the design and the reasoning; identifiers, secrets and open weaknesses stay out.
-- **Free to learn from:** the Part 107, FCC Ham Technician and AI Foundations courses are free and open: content under CC BY-SA 4.0 and code under the MIT License, so they can be reused and adapted with credit. Meletria is all rights reserved.
+- **Free to learn from:** the Part 107, FCC Ham Technician and AI Foundations courses have ended but stay free and open: content under CC BY-SA 4.0 and code under the MIT License, so they can be reused and adapted with credit. Meletria is all rights reserved.
 
 The repositories are also a research record and an experiment in AI-assisted research: AI tools help find sources, compare options, write code and course material, and run checks, while the goals, the decisions and the final approval are the owner's.
