@@ -6,22 +6,14 @@ Cybersecurity student focused on network security and systems, working toward a 
 
 ## Meletria
 
-**[Meletria](https://www.meletria.com)** is a learning platform with a new, streamlined way to study. It combines adaptive review engines, spaced repetition and targeted lessons: the engines track what each learner knows and bring back what needs practice, while the lessons cut the noise and keep to what the goal needs. A later test with new problems shows what really stayed.
+**[Meletria](https://www.meletria.com)** is a learning platform with a new, streamlined way to study. It combines adaptive review engines, spaced repetition and targeted lessons, and a later test with new problems shows what really stayed.
 
-> **Status: invite-only beta, looking for new testers.** Lessons are free during the beta and open with an invitation. Testers are 18 or older and work through German from zero or math from fractions, at their own pace. To ask for an invitation, write to [meletria@sh1.mozmail.com](mailto:meletria@sh1.mozmail.com) and name the course.
+[![The four courses with their levels: Part 107, Ham Radio, Math I and Test Math are complete, German A1 and Math II have begun, the other levels are planned](images/meletria-courses.png)](meletria.md)
 
-| German: *Sounds of German* | Math: *Fractions* |
-|---|---|
-| ![First step of a German lesson in Meletria, with goals and a table of long and short vowels](images/meletria-german.png) | ![First step of a math lesson in Meletria, a problem about loading episodes before a flight](images/meletria-math.png) |
+- **Courses:** German, math for computing and AI, and two new license courses, drone flight (Part 107) and ham radio. [All courses, topic by topic](meletria.md)
+- **Built with:** TypeScript, Next.js, React and PostgreSQL, on one framework that further courses can use, with a written threat model and automatic checks before every release.
 
-- **Prosodia · Language:** German, planned from CEFR A1 to C2. The first A1 lessons are online, with recorded dialogues in computer-made voices and a practice exam at the first checkpoint.
-- **Porisma · Math:** the math behind computing and AI. Math I, from fractions to logarithms, is online; Math II has begun. An optional part, Graduate Test Math, prepares for the math of graduate admission tests.
-- **Built to grow:** lessons, tests, flashcards and review run on one shared framework, kept apart from the course content. It already carries language and math, new subjects such as flight and radio are being added on the same base, and further languages can follow. German is the only language so far.
-- **Security:** answer keys stay on the server, two-step sign-in is available, access is closed by default, and a written threat model links threats to controls and tests.
-- **Quality:** course texts, code and the built website are checked automatically before every release. AI-simulated learners try new lessons, and AI audits look for security, speed and other faults; neither replaces human testers.
-- **Built with:** TypeScript, Next.js, React, PostgreSQL (Supabase), Playwright, Vercel.
-
-The home page is open to everyone; the code is private.
+Status: invite-only beta, free, looking for testers aged 18 or older. To ask for an invitation, write to [meletria@sh1.mozmail.com](mailto:meletria@sh1.mozmail.com) and name the course. The code is private.
 
 ## Two-Speed Trader
 
@@ -66,7 +58,7 @@ Status: in development, paper trading with a simulated broker only. The pictures
 
 ## Earlier Study Courses (Ended)
 
-> **Status: ended, no longer in production.** These three courses are not developed or updated any more, so rules, exam questions and links in them can be out of date. The repositories stay free for anyone to view and inspect. [Meletria](#meletria) supersedes them: the first lesson of a new flight course is online there and the rest is being written, a radio course is planned, and its math course is planned to reach the AI Foundations topics, most of which are not online yet.
+> **Status: ended, no longer in production.** These three courses are not developed or updated any more, so rules, exam questions and links in them can be out of date. The repositories stay free for anyone to view and inspect. [Meletria](#meletria) supersedes them: new flight and radio courses are online there, and its math course is planned to reach the AI Foundations topics, most of which are not online yet.
 
 Free, open courses for certifications and graduate prerequisites, each planned with a stated goal and a way to measure whether the method works. They paired concise lessons and diagrams with spaced-repetition (Anki) cards, and practice tests to find weak areas. The teaching technique was adapted to each subject.
 
